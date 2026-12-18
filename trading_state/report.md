@@ -1,4 +1,4 @@
-# Shariah breakout scan — 2026-12-17 14:26 New York (PAPER)
+# Shariah breakout scan — 2026-12-18 14:21 New York (PAPER)
 
 Universe: SPUS live holdings (214 stocks).
 Market filter: OFF — no new buys
@@ -19,10 +19,11 @@ Market filter: OFF — no new buys
 ## Near breakout (watchlist)
 | Symbol | Close | Level | Distance | Base depth |
 |---|---|---|---|---|
-| PTC | 196.46 | 197.10 | -0.3% | 1% |
-| WELL | 253.16 | 258.27 | -2.0% | 8% |
-| EW | 106.69 | 108.93 | -2.1% | 7% |
-| A | 183.43 | 187.52 | -2.2% | 10% |
-| WAT | 480.42 | 491.59 | -2.3% | 11% |
-| LH | 379.64 | 388.81 | -2.4% | 6% |
-| DHR | 231.18 | 238.15 | -2.9% | 7% |
+| PTC | 196.72 | 197.10 | -0.2% | 1% |
+| A | 184.99 | 187.52 | -1.3% | 10% |
+| WAT | 484.56 | 491.59 | -1.4% | 11% |
+| WELL | 254.38 | 258.27 | -1.5% | 8% |
+| DHR | 234.30 | 238.15 | -1.6% | 7% |
+| LH | 382.05 | 388.81 | -1.7% | 6% |
+| TMO | 712.10 | 726.83 | -2.0% | 9% |
+| EW | 106.32 | 108.93 | -2.4% | 7% |
