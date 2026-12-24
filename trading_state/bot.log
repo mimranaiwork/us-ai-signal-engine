@@ -53,3 +53,4 @@ Watchlist: PTC, A, TMO, WAT, WELL, IDXX, LH, PG, EW
 2026-12-23 20:16:41,959 INFO [PAPER] Shariah scan: 0 breakouts, 11 near, 0 open.
 No actions.
 Watchlist: PTC, IDXX, DHR, TMO, COR, VRSN, A, WAT, PG, LH
+2026-12-24 20:20:39,494 INFO Market closed. Run during market hours, or use --dry-run.
